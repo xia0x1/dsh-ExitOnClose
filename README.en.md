@@ -93,8 +93,8 @@ logs one line and stays inert instead of affecting another plugin or a profile
 boot.
 
 **Version compatibility**: works on DeepSeek Harness Desktop `0.3.0-rc.2`
-(Electron 44.11.5, Node 24.21.0, Windows x64); `0.2.0-rc.2` was verified too.
-Other versions are untested.
+(Electron 44.11.5, Node 24.21.0, Windows x64); `0.2.0-rc.2`/`0.2.1-rc.2` were
+verified too. Other versions are untested.
 
 ## License
 
