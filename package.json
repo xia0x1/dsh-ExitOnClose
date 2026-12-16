@@ -43,7 +43,7 @@
     }
   },
   "scripts": {
-    "test": "node --test \"test/*.test.mjs\""
+    "test": "node --test"
   },
   "optionalDependencies": {
     "@koromix/koffi-win32-x64": "^3.1.1"

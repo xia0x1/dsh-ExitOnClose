@@ -17,4 +17,6 @@ jobs:
           node-version: ${{ matrix.node }}
       # The unit tests cover pure process-tree rules and import nothing else, so
       # they need no install step and no native dependency.
-      - run: node --test "test/*.test.mjs"
+      # Use the runner's default test discovery: Node 20 treats a quoted glob
+      # as a literal path, while Node 22+ expands it (see the CI matrix).
+      - run: node --test

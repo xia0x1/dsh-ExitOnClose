@@ -78,7 +78,7 @@ locale/              display name and description for the Plugins page
 ```
 
 ```powershell
-node --test "test/*.test.mjs"     # no install step, no dependencies
+node --test                       # no install step, no dependencies
 ```
 
 The installed plugin also has a safe mode: set `DSH_EXIT_ON_CLOSE_DRY_RUN=1`

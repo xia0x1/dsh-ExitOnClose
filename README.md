@@ -59,7 +59,7 @@ locale/              插件页显示用的名称与描述
 ```
 
 ```powershell
-node --test "test/*.test.mjs"     # 零依赖，不需要安装任何东西
+node --test                       # 零依赖，不需要安装任何东西
 ```
 
 已安装的插件本身也支持安全模式：设置 `DSH_EXIT_ON_CLOSE_DRY_RUN=1` 后再启动桌面端，关闭按钮只记录、不结束进程。
