@@ -72,4 +72,4 @@ node --test                       # 零依赖，不需要安装任何东西
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
